@@ -1,0 +1,5 @@
+﻿indicator,coded_1,coded_0,percent_coded_1,ids_coded_1
+explicit_reviewed_count,8,1,88.88888888888889,"A1, A2, A3, B1, B2, B3, C1, C2"
+judgement_first,1,8,11.11111111111111,C3
+additional_review_rate,1,8,11.11111111111111,C1
+explicit_corrective_recommendation,1,8,11.11111111111111,C3
